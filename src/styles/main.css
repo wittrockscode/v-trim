@@ -1,0 +1,45 @@
+:root {
+  --background: #252A34;
+  --background1: rgba(37, 42, 52, 1);
+  --background2: rgba(41, 50, 64, 1);
+  --text: #EAEAEA;
+  --text-alt: #cacaca;
+  --grey: #868686;
+  --primary: #08D9D6;
+  --primary-highlight: #00FFF7;
+  --alert: #FF2E63;
+  --overlay: rgba(255,255,255,0.05);
+  --overlay-primary: rgba(8, 217, 214, 0.1);
+  --overlay-alert: rgba(255, 100, 100, 0.05);
+}
+
+body {
+  min-height: 100vh;
+  color: var(--text);
+  transition:
+    color 0.5s,
+    background-color 0.5s;
+  line-height: 1.6;
+  font-family: monospace;
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--background);
+  background: radial-gradient(circle,var(--background1) 0%, var(--background2) 100%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem;
+  font-weight: normal;
+}
